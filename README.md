@@ -10,3 +10,5 @@ aviation，photograph
 - [SKILL.md](skills/aviation-manual/SKILL.md)
 
 本仓库不包含航空手册PDF、公司资料或私人会话记录；使用时需自行配置资料库。
+
+默认回答顺序：**先用最简单的话讲懂 → 列明手册出处 → 主动附原文截图**。内部先查证，再按此顺序回答。
