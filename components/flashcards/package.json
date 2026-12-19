@@ -1,0 +1,14 @@
+{
+  "name": "kai-flashcards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "tsc --noEmit && node --experimental-strip-types --test test.mjs"
+  },
+  "dependencies": {
+    "ts-fsrs": "5.4.2"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

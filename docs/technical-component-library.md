@@ -1,6 +1,6 @@
 # 个人技术组件库
 
-版本：V1.0  
+版本：V1.1<br>
 建立日期：2026年12月15日  
 用途：收集、评估和复用优秀开源技术，为未来开发原创 App 提供技术储备。
 
@@ -19,7 +19,7 @@
 
 ## 二、组件登记表
 
-目前尚未正式收录经过验证的项目。
+[闪卡组件源码、固定版本与测试说明](../components/flashcards/) · 各项验证范围见下表。
 
 每发现一个值得研究的 GitHub 项目，就建立一条记录：
 
@@ -46,6 +46,18 @@
 - **许可：** 上游仓库 [Apache-2.0](https://github.com/HKUDS/DeepTutor/blob/main/LICENSE)；若复用具体代码，须再核对固定版本的声明、依赖及模型许可。本登记不复制上游代码。
 - **验证标准：** 提前导入有文字层的 PDF，在 iPhone 飞行模式且 Wi-Fi 关闭时重新打开 App，提出新问题；有依据时返回可点开的原文页码，无依据时明确说明。联网增强单独验证。
 
+### TECH-002 至 TECH-006 · 记忆闪卡
+
+| 编号 | 上游或来源 | 核心能力及复用方式 | 平台及验证 |
+|---|---|---|---|
+| TECH-002 | [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) 和 [词光](https://github.com/designfuchen/word-atlas) · MIT | 引入调度算法，提取状态序列化与四档复习预览 | TypeScript，Node 测试通过 |
+| TECH-003 | [swift-fsrs](https://github.com/open-spaced-repetition/swift-fsrs) · MIT | Swift 包集成 FSRS-6，供原生学习应用使用 | macOS 测试通过，iOS 真机待测 |
+| TECH-004 | [True Recall](https://github.com/pieralukasz/true-recall) · MIT | 提取文本挖空解析器，按编号批量生成背诵卡 | TypeScript，Node 测试通过 |
+| TECH-005 | [Recall](https://github.com/Madlezz/Recall) · MIT | 提取连续学习统计、宽限和配对积分规则 | TypeScript，Node 测试通过 |
+| TECH-006 | [独立实现](../components/flashcards/src/occlusion.ts) | 图片矩形归一化与逐项揭晓，供课本遮挡练习使用 | TypeScript，Node 测试通过，界面待接入 |
+
+TypeScript 模块在 iPhone 上需接入 Web 容器或移植。尚未验证小红书运行环境。具体来源、许可和用法见[组件说明](../components/flashcards/README.md)。
+
 ## 三、收录原则
 
 1. **功能优先**：重点保存真正有价值的核心能力，而不是软件外观。
@@ -58,6 +70,10 @@
 发现优秀项目 → 分析核心技术 → 评估许可证与兼容性 → 提取或重新实现 → 测试验证 → 纳入组件库 → 用于原创产品
 
 ## 五、版本记录
+
+**V1.1 — 2026年12月19日**
+
+- 新增 5 项闪卡组件。Node 通过 7 项测试，macOS Swift 通过 1 项测试。
 
 **V1.0 — 2026年12月15日**
 
