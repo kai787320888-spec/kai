@@ -1,6 +1,6 @@
 # 个人技术组件库
 
-版本：V1.2<br>
+版本：V1.3<br>
 建立日期：2026年12月15日  
 用途：收集、评估和复用优秀开源技术，为未来开发原创 App 提供技术储备。
 
@@ -14,7 +14,7 @@
 | 文件管理 | 文件搜索、分类、压缩、格式转换 |
 | 数据处理 | 数据分析、信息提取、自动化 |
 | 游戏开发 | 3D 渲染、物理模拟、角色控制、寻路 |
-| 手机功能 | 相机、定位、传感器、离线存储 |
+| 手机功能 | 相机、定位、传感器、离线存储、蓝牙离线通信与组网 |
 | 用户界面 | 动画、交互组件、图表、页面布局 |
 | 设计与审美 | 艺术方向、版式、字体、配色、动效与设计质检（见独立分类） |
 
@@ -59,6 +59,31 @@
 
 TypeScript 模块在 iPhone 上需接入 Web 容器或移植。尚未验证小红书运行环境。具体来源、许可和用法见[组件说明](../components/flashcards/README.md)。
 
+### TECH-007 至 TECH-022 · 蓝牙低功耗、设备发现与 Mesh
+
+[蓝牙通信组件库（固定提交、许可、源码摘选及恢复脚本）](../components/bluetooth/README.md)
+
+| 编号 | 项目 | 核心能力与验证状态 |
+|---|---|---|
+| TECH-007 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat/tree/18cfe41e06418dd5aec1818c29a17c765a8dd5de) | 纯 BLE 自动发现、GATT 双角色、限跳去重、接力、流控；原始源码快照已保存；未运行 |
+| TECH-008 | [airfranceklm/ble-mesh](https://archive.softwareheritage.org/browse/revision/77414732c6f95b4b1c67250e992e923dbc3f2475/) | 分包、会话隔离、双角色连接、历史同步和中继；找到原始存档，完整包待取 |
+| TECH-009 | [getknit/knit-ios](https://github.com/getknit/knit-ios/tree/dd3fa71c6f16a1cd1a36a4f9d53390ff296a4758) | 跨 iOS/Android 纯蓝牙组网与已有连接后台维持；原始源码快照已保存；未运行 |
+| TECH-010 | [saken03/MeshNetIOS](https://github.com/saken03/MeshNetIOS/tree/4acfc0279041ba526797ca7170b13578fd1bfbbf) | 距离向量式跨设备路由，自动发现、转发；许可未确认，仅来源记录 |
+| TECH-011 | [steamclock/bluejay](https://github.com/steamclock/bluejay/tree/cf394b91af0e6029be8c85f3812440797b3812d6) | Swift BLE 连接、读写队列、后台状态恢复；原始源码快照已保存；未运行 |
+| TECH-012 | [zssz/BerkananSDK](https://github.com/zssz/BerkananSDK/tree/7bcbad726aa451e09860a0a9ae77414ded9a0f4f) | 无配对消息广播、TTL 去重、多跳；原始源码快照已保存；未运行 |
+| TECH-013 | [kylebrowning/BLESwift](https://github.com/kylebrowning/BLESwift/tree/a0c10bac3d5b54a48215684c6006046055c2db94) | Swift 6.2 async/await、GATT 双角色、恢复、模拟测试；原始源码快照已保存；未运行 |
+| TECH-014 | [chrisballinger/AirShare](https://github.com/chrisballinger/AirShare/tree/b830af36ee6438bb481b4cc327a516e6595336aa) | BLE/Wi-Fi P2P 会话抽象及发现；原始源码快照已保存；未运行 |
+| TECH-015 | [chrisballinger/BLEMeshChat](https://github.com/chrisballinger/BLEMeshChat/tree/5f01ea9be2ca792192fb366f4c031a7eb33708de) | 早期离线 Mesh、延迟容忍和存储转发思路；原始源码快照已保存；未运行 |
+| TECH-016 | [thomsmed/ble-chat-ios](https://github.com/thomsmed/ble-chat-ios/tree/11b352cdb67e1ea65667dfdb0a129c4bb9d7da03) | SwiftUI BLE 主机/访客连接、GATT 服务及扫描；原始源码快照已保存；未运行 |
+| TECH-017 | [fwcd/distributed-chat](https://github.com/fwcd/distributed-chat/tree/14c51e5d9f19c68fdbff3c2e013ce4fb34fe3302) | 传输无关消息模型与 BLE/仿真分层；原始源码快照已保存；未运行 |
+| TECH-018 | [JacobStarheim/mesh-chat](https://github.com/JacobStarheim/mesh-chat/tree/e4a91ab1b75dac30f03b9f8085d1d5818e2182b2) | 七跳限跳去重、签名、公用频道、缓存补发；许可未确认，仅来源记录 |
+| TECH-019 | [trancee/bitchat-mesh](https://github.com/trancee/bitchat-mesh/tree/408fb824eca67903e652d191425a64c3016c9b98) | 拆出的 Bitchat iOS/Android BLE 核心组件与测试；原始源码快照已保存；未运行 |
+| TECH-020 | [PureSwift/GATT](https://github.com/PureSwift/GATT/tree/658cee277f66dc5f461a9d060adaed9570f3962a) | CoreBluetooth 双角色 GATT 抽象，跨平台协议层；原始源码快照已保存；未运行 |
+| TECH-021 | [upwan8152/NoxRail](https://github.com/upwan8152/NoxRail/tree/530c9b46b477c17032c79a141d79b9f661243010) | 纯 BLE 多跳路由、端对端加密示例；许可未确认，仅来源记录 |
+| TECH-022 | [bridgefy/sdk-ios](https://github.com/bridgefy/sdk-ios/tree/8fbff224354765edeb5c59c90cf0503d59a4044c) | 商业 BLE Mesh SDK，含 iOS 26 Live Activity 方案；仅文档候选 |
+
+本次保存具备许可文件的 11 套原始 GitHub 源码归档，法荷航 2019 年原始提交另从公共软件档案找回（完整包待取）。7 个许可允许的来源已提取关键源码与原许可证。未检验新代码的真机锁屏或多跳表现；禁止把已收录当成已验证。GPL、许可不明及商业 SDK 与可复用组件隔离。
+
 ### 设计与审美 · 候选技能与参考资源
 
 以下是设计方法和参考工具，不计入已验证的技术组件。收录仅为公开链接与独立总结，尚未验证具体安装版本及许可；实际集成前检查上游许可、依赖和版本。
@@ -87,6 +112,10 @@ TypeScript 模块在 iPhone 上需接入 Web 容器或移植。尚未验证小�
 发现优秀项目 → 分析核心技术 → 评估许可证与兼容性 → 提取或重新实现 → 测试验证 → 纳入组件库 → 用于原创产品
 
 ## 五、版本记录
+
+**V1.3 — 2026年12月26日**
+
+- 新增蓝牙通信 16 项固定版本与许可档案、关键源码摘选及可复现下载脚本；无新增真机验收结果。
 
 **V1.2 — 2026年12月23日**
 
