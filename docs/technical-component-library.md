@@ -66,7 +66,7 @@ TypeScript 模块在 iPhone 上需接入 Web 容器或移植。尚未验证小�
 | 编号 | 项目 | 核心能力与验证状态 |
 |---|---|---|
 | TECH-007 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat/tree/18cfe41e06418dd5aec1818c29a17c765a8dd5de) | 纯 BLE 自动发现、GATT 双角色、限跳去重、接力、流控；原始源码快照已保存；未运行 |
-| TECH-008 | [airfranceklm/ble-mesh](https://archive.softwareheritage.org/browse/revision/77414732c6f95b4b1c67250e992e923dbc3f2475/) | 分包、会话隔离、双角色连接、历史同步和中继；找到原始存档，完整包待取 |
+| TECH-008 | [airfranceklm/ble-mesh](https://archive.softwareheritage.org/browse/revision/77414732c6f95b4b1c67250e992e923dbc3f2475/) | 分包、会话隔离、双角色连接、历史同步和中继；原始20个文件完整恢复，Git 树哈希一致；未编译、未真机验证 |
 | TECH-009 | [getknit/knit-ios](https://github.com/getknit/knit-ios/tree/dd3fa71c6f16a1cd1a36a4f9d53390ff296a4758) | 跨 iOS/Android 纯蓝牙组网与已有连接后台维持；原始源码快照已保存；未运行 |
 | TECH-010 | [saken03/MeshNetIOS](https://github.com/saken03/MeshNetIOS/tree/4acfc0279041ba526797ca7170b13578fd1bfbbf) | 距离向量式跨设备路由，自动发现、转发；许可未确认，仅来源记录 |
 | TECH-011 | [steamclock/bluejay](https://github.com/steamclock/bluejay/tree/cf394b91af0e6029be8c85f3812440797b3812d6) | Swift BLE 连接、读写队列、后台状态恢复；原始源码快照已保存；未运行 |
@@ -82,7 +82,7 @@ TypeScript 模块在 iPhone 上需接入 Web 容器或移植。尚未验证小�
 | TECH-021 | [upwan8152/NoxRail](https://github.com/upwan8152/NoxRail/tree/530c9b46b477c17032c79a141d79b9f661243010) | 纯 BLE 多跳路由、端对端加密示例；许可未确认，仅来源记录 |
 | TECH-022 | [bridgefy/sdk-ios](https://github.com/bridgefy/sdk-ios/tree/8fbff224354765edeb5c59c90cf0503d59a4044c) | 商业 BLE Mesh SDK，含 iOS 26 Live Activity 方案；仅文档候选 |
 
-本次保存具备许可文件的 11 套原始 GitHub 源码归档，法荷航 2019 年原始提交另从公共软件档案找回（完整包待取）。7 个许可允许的来源已提取关键源码与原许可证。未检验新代码的真机锁屏或多跳表现；禁止把已收录当成已验证。GPL、许可不明及商业 SDK 与可复用组件隔离。
+本次保存具备许可文件的 11 套原始 GitHub 源码归档，法荷航 2019 年原始提交另从公共软件档案完整恢复 20 个文件，原 Git 树哈希一致。8 个许可允许的来源已收录关键或完整源码与原许可证。未检验新代码的真机锁屏或多跳表现；禁止把已收录当成已验证。GPL、许可不明及商业 SDK 与可复用组件隔离。
 
 ### 设计与审美 · 候选技能与参考资源
 

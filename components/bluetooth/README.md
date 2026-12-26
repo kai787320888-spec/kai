@@ -13,7 +13,7 @@
 | 编号 | 上游（固定提交） | 核心能力 | 许可与使用边界 | 状态 |
 |---|---|---|---|---|
 | TECH-007 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat/tree/18cfe41e06418dd5aec1818c29a17c765a8dd5de) | 纯 BLE 自动发现、GATT 双角色、限跳去重、接力、流控 | Unlicense；独立蓝牙栈与中继参考；原应用还含互联网传输，不能整套接入 | 原始源码快照已保存；未运行 |
-| TECH-008 | [airfranceklm/ble-mesh](https://archive.softwareheritage.org/browse/revision/77414732c6f95b4b1c67250e992e923dbc3f2475/) | 分包、会话隔离、双角色连接、历史同步和中继 | MIT（目录含 MIT_LICENSE，须随源码保存核验）；2019-11-21；原 GitHub、Raw、CocoaPods 404，Software Heritage 按原提交恢复；完整下载、编译及真机待验 | 找到原始存档，完整包待取 |
+| TECH-008 | [airfranceklm/ble-mesh](https://archive.softwareheritage.org/browse/revision/77414732c6f95b4b1c67250e992e923dbc3f2475/) | 分包、会话隔离、双角色连接、历史同步和中继 | MIT（原始 MIT_LICENSE 已核验并随源码保留）；2019-11-21；原 GitHub 不可用，Software Heritage 恢复全部 20 文件，Git 树 SHA-1 与原始目录完全一致；编译及真机待验 | 完整原始源码已恢复 |
 | TECH-009 | [getknit/knit-ios](https://github.com/getknit/knit-ios/tree/dd3fa71c6f16a1cd1a36a4f9d53390ff296a4758) | 跨 iOS/Android 纯蓝牙组网与已有连接后台维持 | GPL-3.0；GPL-3.0：隔离评估；已上架但双熄屏新发现不可靠 | 原始源码快照已保存；未运行 |
 | TECH-010 | [saken03/MeshNetIOS](https://github.com/saken03/MeshNetIOS/tree/4acfc0279041ba526797ca7170b13578fd1bfbbf) | 距离向量式跨设备路由，自动发现、转发 | unclassified；未找到明确许可，只记录出处，不复制代码 | 许可未确认，仅来源记录 |
 | TECH-011 | [steamclock/bluejay](https://github.com/steamclock/bluejay/tree/cf394b91af0e6029be8c85f3812440797b3812d6) | Swift BLE 连接、读写队列、后台状态恢复 | MIT；MIT；单连接框架，非多人 Mesh | 原始源码快照已保存；未运行 |
@@ -29,7 +29,7 @@
 | TECH-021 | [upwan8152/NoxRail](https://github.com/upwan8152/NoxRail/tree/530c9b46b477c17032c79a141d79b9f661243010) | 纯 BLE 多跳路由、端对端加密示例 | unclassified；无明确许可证，链接参考；作者说明后台中继不可靠 | 许可未确认，仅来源记录 |
 | TECH-022 | [bridgefy/sdk-ios](https://github.com/bridgefy/sdk-ios/tree/8fbff224354765edeb5c59c90cf0503d59a4044c) | 商业 BLE Mesh SDK，含 iOS 26 Live Activity 方案 | 商业 SDK；未核实开源再分发许可；需要 SDK 授权/密钥；不复制二进制或宣称永久免费；不作为纯开源组件 | 仅文档候选 |
 
-[manifest.json](manifest.json) 保存完整固定提交、原始归档 SHA-256、文件与许可证清单。对已获得的原始归档，可用 [fetch_sources.py](fetch_sources.py) 重新获取并验证。这里的 [source-extracts](source-extracts/) 保存若干许可允许的上游原始关键源码与原许可证，不是可直接单独编译的 Swift 模块；必要的同版本依赖应从固定上游获取。未核实许可的仓库不分发源码；GPL 仅独立研究，未经许可不混入闭源应用。商业 SDK 只记来源。法荷航源档案正在取回，暂不对其残缺代码做集成或公开再分发。
+[manifest.json](manifest.json) 保存完整固定提交、原始归档 SHA-256、文件与许可证清单。对已获得的原始归档，可用 [fetch_sources.py](fetch_sources.py) 重新获取并验证。这里的 [source-extracts](source-extracts/) 保存若干许可允许的上游原始关键源码与原许可证，不是可直接单独编译的 Swift 模块；必要的同版本依赖应从固定上游获取。未核实许可的仓库不分发源码；GPL 仅独立研究，未经许可不混入闭源应用。商业 SDK 只记来源。法荷航原始源码（包括 13 个 Swift 文件、MIT 许可证、README、Xcode 工程和 podspec）已完整恢复，见 [原始目录](source-extracts/airfranceklm-ble-mesh-7741473/)。Git 树 SHA-1：`9a2fc363adde4657c8bdbe371c1d8db052810e31`，与档案中的根树完全一致。源码原样保存；任何兼容性改动须在产品适配层另行记录。
 
 ## 真机验收建议
 
