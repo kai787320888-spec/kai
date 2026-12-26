@@ -66,7 +66,7 @@ TypeScript 模块在 iPhone 上需接入 Web 容器或移植。尚未验证小�
 | 编号 | 项目 | 核心能力与验证状态 |
 |---|---|---|
 | TECH-007 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat/tree/18cfe41e06418dd5aec1818c29a17c765a8dd5de) | 纯 BLE 自动发现、GATT 双角色、限跳去重、接力、流控；原始源码快照已保存；未运行 |
-| TECH-008 | [airfranceklm/ble-mesh](https://archive.softwareheritage.org/browse/revision/77414732c6f95b4b1c67250e992e923dbc3f2475/) | 分包、会话隔离、双角色连接、历史同步和中继；原始20个文件完整恢复，Git 树哈希一致；未编译、未真机验证 |
+| TECH-008 | [airfranceklm/ble-mesh](https://archive.softwareheritage.org/browse/revision/77414732c6f95b4b1c67250e992e923dbc3f2475/) | 分包、会话隔离、双角色连接、历史同步和中继；原始20个文件完整恢复，Git 树哈希一致；独立适配版编译、3 项协议单测、2 项 Release UI 测试通过；未真机验证 |
 | TECH-009 | [getknit/knit-ios](https://github.com/getknit/knit-ios/tree/dd3fa71c6f16a1cd1a36a4f9d53390ff296a4758) | 跨 iOS/Android 纯蓝牙组网与已有连接后台维持；原始源码快照已保存；未运行 |
 | TECH-010 | [saken03/MeshNetIOS](https://github.com/saken03/MeshNetIOS/tree/4acfc0279041ba526797ca7170b13578fd1bfbbf) | 距离向量式跨设备路由，自动发现、转发；许可未确认，仅来源记录 |
 | TECH-011 | [steamclock/bluejay](https://github.com/steamclock/bluejay/tree/cf394b91af0e6029be8c85f3812440797b3812d6) | Swift BLE 连接、读写队列、后台状态恢复；原始源码快照已保存；未运行 |

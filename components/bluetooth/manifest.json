@@ -72,7 +72,7 @@
     "file_count": 20,
     "swift_files": 13,
     "source_directory": "source-extracts/airfranceklm-ble-mesh-7741473",
-    "validation": "原始文件内容完整性已验证；编译及实机待验"
+    "validation": "原始源码逐字节完整性验证；独立 iOS 适配版已编译并签名、3 项协议单测及 2 项 Release UI 测试通过。原样上游工程未独立编译；前台 BLE、锁屏、真实多跳待真机验证。"
   },
   {
     "repo": "getknit/knit-ios",
